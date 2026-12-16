@@ -3,121 +3,129 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark light">
-<title>Privacy Policy · Combine.</title>
-<meta name="description" content="How Combine. handles your information. Your health data stays on your phone.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Privacy policy · Combine.</title>
+<meta name="description" content="Combine.'s privacy policy: your health data stays on your phone. No account, no ads and no tracking.">
 <style>
-:root{--bg:#f6f6f8;--card:#ffffff;--border:#e5e5ea;--text:#0b0b0d;--text2:#4a4a52;--muted:#6e6e78;--accent:#2a78d6;--tint:#e8f1fc}
-@media (prefers-color-scheme:dark){:root{--bg:#000000;--card:#141417;--border:#26262b;--text:#f5f5f7;--text2:#b4b4bc;--muted:#80808a;--accent:#3d8ef0;--tint:#0f1d30}}
+:root{--line:rgba(255,255,255,.09);--text2:#d1d1d6;--muted:#8e8e93;--accent:#3d8ef0;--e:#d6409f;--b:#a855f7;--s:#9a7be8;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;font-size:16px}
-.wrap{max-width:720px;margin:0 auto;padding:28px 20px 56px}
-.logo{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-weight:700;font-size:30px;letter-spacing:-.3px;margin:0 0 28px}
-h1{font-size:32px;line-height:1.15;letter-spacing:-.8px;font-weight:800;margin:0 0 6px}
-.date{color:var(--muted);font-size:14px;margin:0 0 22px}
-.intro{color:var(--text2);margin:0 0 18px}
-.short{background:var(--tint);border:1px solid var(--accent);border-radius:16px;padding:16px 18px;margin:0 0 22px;font-size:17px}
-.short b{color:var(--accent)}
-.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px 18px 8px;margin:0 0 14px}
-.card h2{font-size:19px;letter-spacing:-.3px;font-weight:800;margin:0 0 10px}
-.card p{margin:0 0 12px;color:var(--text2)}
-.card ul{list-style:none;padding:0;margin:0 0 12px}
-.card li{position:relative;padding-left:22px;margin:0 0 9px;color:var(--text2)}
-.card li:before{content:"";position:absolute;left:3px;top:.62em;width:7px;height:7px;background:var(--accent);transform:rotate(45deg)}
-.card strong{color:var(--text)}
-.sub{font-weight:700;color:var(--text);margin:14px 0 8px}
-a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
-footer{color:var(--muted);font-size:13px;text-align:center;margin-top:26px}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{margin:0;background:#000;color:#fff;font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:#7fb0ff}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;opacity:.22;animation:drift 26s ease-in-out infinite alternate}
+.aurora i:nth-child(1){background:radial-gradient(circle,var(--e) 0,transparent 62%);left:-25vmax;top:-30vmax}
+.aurora i:nth-child(2){background:radial-gradient(circle,var(--b) 0,transparent 62%);right:-30vmax;top:10vh;animation-duration:32s;animation-delay:-8s}
+.aurora i:nth-child(3){background:radial-gradient(circle,var(--accent) 0,transparent 62%);left:10vw;bottom:-45vmax;animation-duration:38s;animation-delay:-15s;opacity:.16}
+@keyframes drift{50%{transform:translate(6vmax,4vmax) scale(1.12)}100%{transform:translate(-5vmax,7vmax) scale(.94)}}
+header,main,footer{width:min(760px,100% - 40px);margin-inline:auto}
+header{display:flex;align-items:center;gap:18px;padding-top:24px}
+.logo{color:#fff;display:block}
+.logo svg{height:28px;width:auto;display:block}
+nav{margin-left:auto;display:flex;gap:18px;font-size:15px;font-weight:600}
+nav a{color:var(--text2);text-decoration:none}
+nav a:hover{color:#fff}
+main{margin-block:26px 34px;padding:44px clamp(22px,5vw,54px);border-radius:30px;background:rgba(14,14,17,.82);border:1px solid var(--line);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);animation:rise .9s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.97)}}
+h1{font-size:clamp(40px,7vw,64px);line-height:1.04;letter-spacing:-.035em;font-weight:800;margin:0 0 14px;background:linear-gradient(90deg,#ff5fb5,var(--b) 40%,var(--s) 70%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:24px;line-height:1.2;letter-spacing:-.02em;margin:38px 0 12px}
+p{margin:0;color:var(--text2)}
+p+p{margin-top:12px}
+li{color:var(--text2)}
+ul{padding-left:22px;margin:12px 0;display:grid;gap:6px}
+strong{color:#fff}
+.date{color:var(--muted);font-size:14px;margin-bottom:18px}
+footer{padding-bottom:56px;color:var(--muted);font-size:14px;text-align:center}
+footer a{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
-
 <body>
-<div class="wrap">
-  <div class="logo">Combine.</div>
-  <h1>Privacy Policy</h1>
-  <p class="date">Last updated: 11 December 2026</p>
-  <p class="intro">Combine. is made by Ali Tahir (“I”, “me”). This policy explains what the app does with your information.</p>
-  <div class="short"><b>The short version:</b> your health data stays on your phone.</div>
-
-  <section class="card">
-    <h2>What Combine reads</h2>
-    <p>With your permission, Combine reads the following from Apple Health (iPhone) or Health Connect (Android):</p>
-    <ul>
-      <li>Active and resting calories burned, and total calories burned</li>
-      <li>Steps</li>
-      <li>Food logged: calories, protein, carbohydrates and fat</li>
-      <li>Weight, body fat percentage and lean body mass (and, on iPhone, BMI)</li>
-      <li>Distance, floors climbed and exercise minutes</li>
-      <li>Heart rate (resting, average, maximum), heart-rate variability, VO₂ max, blood oxygen and breathing rate</li>
-      <li>Sleep duration, sleep stages and sleep times (also used to work out your usual bedtime for the nightly report)</li>
-      <li>Water, fibre, sugar and sodium logged</li>
-      <li>Every other nutrient your food apps save to Apple Health or Health Connect: saturated, monounsaturated and polyunsaturated fat, cholesterol, caffeine, vitamins A, B1, B2, B3, B5, B6, B7 (biotin), B9 (folate), B12, C, D, E and K, and the minerals calcium, iron, magnesium, phosphorus, potassium, zinc, chloride, copper, manganese, selenium, iodine, chromium and molybdenum</li>
-      <li>Workouts: the kind of each workout (running, swimming, strength training…), when it started and ended, its duration, and the energy burned and distance when they were recorded</li>
-    </ul>
-    <p><strong>How far back:</strong> each time you open it, Combine reads your recent days (about the last four months). Once each December, it also reads up to a year back, so the yearly report can show your whole year. On Android, reading data older than 30 days needs Health Connect’s past-data permission, which Combine asks for.</p>
-    <p class="sub">If you choose to, Combine also reads:</p>
-    <ul>
-      <li><strong>Hevy workouts</strong> via Hevy’s API, using an API key you provide</li>
-      <li><strong>Files you choose to import</strong>: a workout export (for example from Hevy or Strong), a body-measurement export from a smart-scale app, or a Garmin data export. Combine reads the file on your phone; it is not uploaded anywhere.</li>
-    </ul>
-    <p>Combine <strong>never writes</strong> to Apple Health or Health Connect. On Android, if you allow background access, Combine also reads this data while the app is closed, only to keep your nightly report up to date.</p>
-    <p><strong>Health Connect (Android):</strong> Combine’s use of information received from Health Connect follows Google’s Health Connect Permissions policy, including its limited-use requirements. The data is used only to show you your own figures, reports and insights inside Combine. It is not used for advertising, it is not sold and it is not shared; it stays on your phone unless you choose to send a report.</p>
-  </section>
-
-  <section class="card">
-    <h2>What you enter yourself</h2>
-    <p>Combine also keeps the things you type in, on your phone: your name (optional, used for the greeting and your report), sex, age, height and weight (used to estimate your resting calories and work out your maintenance calories; Combine does not suggest a maintenance figure until you have entered them), a maintenance figure of your own if you choose to type one, your goal, eating target and step goal, your colour, layout, unit and text-size choices, and the name and phone number of a coach if you add one for reports. This stays on your device with everything else Combine saves.</p>
-  </section>
-
-  <section class="card">
-    <h2>Where your data goes</h2>
-    <ul>
-      <li>All of the data above is processed and stored <strong>only on your device</strong>. I do not run a server, and Combine does not upload your health data anywhere.</li>
-      <li>If you back up your phone (iCloud on iPhone, Google on Android), that backup may include Combine’s saved data; it stays in your own account and Combine does not send it anywhere.</li>
-      <li>Your Hevy API key is stored in your phone’s secure storage (iOS Keychain / Android Keystore) and is only ever sent to Hevy (api.hevyapp.com) to download your workouts.</li>
-      <li>Combine has <strong>no advertising, no analytics and no tracking</strong>. Health data is never sold, shared, or used for advertising or marketing.</li>
-      <li><strong>Purchases:</strong> if you buy Combine Premium, the payment is handled by Apple or Google. Combine uses a service called RevenueCat to check whether your subscription is active. RevenueCat receives an anonymous app ID and your purchase history for Combine (what was bought and when). It does not receive your name, your payment details or any health data; as with any internet request, it can see your IP address. See revenuecat.com/privacy. If you would like that purchase record deleted, email me and I will have it deleted.</li>
-      <li><strong>App updates (iPhone):</strong> when you open the app, Combine asks Apple’s App Store (itunes.apple.com) whether a newer version is available, and tells you if there is. The request names only Combine’s App Store listing and the region your phone is set to. It contains no health data and nothing about you; as with any internet request, Apple’s servers can see your IP address. On Android, updates come through Google Play and Combine makes no request of its own.</li>
-      <li>Notifications are created on your phone. Their content is not sent to me.</li>
-      <li><strong>Widget and Dynamic Island (iPhone):</strong> the Home Screen and Lock Screen widget, and the optional Dynamic Island card, show today’s eaten, burned and net calories. They are built on your phone and shown by iOS; the figures are not sent to me.</li>
-      <li><strong>Send feedback:</strong> the button in the About Combine card at the bottom of Settings opens a new email, in your own email app, addressed to combineapp.support@gmail.com. Its last line names the version and build number of Combine and your phone’s software (for example “Sent from Combine 1.15.0 (47) on iOS 19.2”), the same numbers that About Combine shows; you can change or delete anything before sending. Nothing is sent unless you press Send in your email app. If you do, I see your email address and what you wrote, and I use it only to reply and to improve Combine. I keep it only as long as I need it, and I will delete it if you ask.</li>
-      <li><strong>In-app events:</strong> while a seasonal event such as Christmas is on, Combine notes on your phone that you opened the app during it, so your yearly report can list the event looks you unlocked that year. The note is kept on your phone only, like the rest of your settings; it is not sent to me or anyone else, and Delete all Combine data removes it.</li>
-      <li><strong>Ratings:</strong> after you have used the app on several days, Combine may ask you to rate it, using Apple’s or Google’s own rating prompt (never more than three times a year). To decide when to ask, it keeps a count of the days you have opened the app and the dates it asked, on your phone only. Apple or Google handles the rating itself; I do not see who rated.</li>
-      <li><strong>Reports you share:</strong> if you use Share report (PDF) or “Send to coach”, Combine creates a PDF of your report on your phone and opens Messages or your phone’s share sheet with it attached. It is only sent if you press Send in the app you choose, and only to the person you choose. The report holds the figures it shows, and your name if you entered one.</li>
-    </ul>
-  </section>
-
-  <section class="card">
-    <h2>About the figures</h2>
-    <p>Combine shows what your phone, watch and other apps record. If a device isn’t worn or isn’t connected, or an activity isn’t recorded, figures such as calories burned, steps and workouts can come out too low, and your balance and recovery can look off. Maintenance calories, eating targets, muscle recovery and suggested weights are estimates worked out from your own numbers. Combine is not a medical device and does not give medical advice.</p>
-  </section>
-
-  <section class="card">
-    <h2>Your choices</h2>
-    <ul>
-      <li>You can change which data Combine can read at any time in the Health app (iPhone: Settings → Health → Data Access &amp; Devices → Combine) or in Health Connect (Android: Health Connect → App permissions → Combine).</li>
-      <li>Settings → “Delete all Combine data” removes what Combine has stored on your phone: the details you entered, the health figures and workouts it saved, your Hevy key, and the figures shown in the widget and Dynamic Island. It keeps one small note, whether your Premium is active, so the app knows your plan when it opens or when you are offline. To remove everything, including your Hevy key, use Delete all Combine data before you uninstall the app. Subscriptions are managed and cancelled in your App Store or Google Play account settings.</li>
-    </ul>
-  </section>
-
-  <section class="card">
-    <h2>Children</h2>
-    <p>Combine is not directed at children under 13.</p>
-  </section>
-
-  <section class="card">
-    <h2>Changes</h2>
-    <p>If this policy changes, the new version will be posted here with a new date.</p>
-  </section>
-
-  <section class="card">
-    <h2>Contact</h2>
-    <p><a href="mailto:combineapp.support@gmail.com">combineapp.support@gmail.com</a></p>
-  </section>
-
-  <footer>Combine. · Made by Ali Tahir</footer>
-</div>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<header>
+  <a class="logo" href="https://combineapp.org/" aria-label="Combine. website"><svg viewBox="43 300 4371 798" aria-hidden="true" focusable="false"><path fill="currentColor" d="M397 360Q463 360 505.5 379.5Q548 399 581 425Q601 440 611.5 428.5Q622 417 626 374H649Q647 413 646.0 468.5Q645 524 645 616H622Q617 570 609.0 537.5Q601 505 587.0 480.0Q573 455 547 435Q522 410 489.0 398.0Q456 386 420 386Q366 386 328.0 414.5Q290 443 266.5 492.0Q243 541 232.0 602.5Q221 664 221 730Q221 797 232.5 858.5Q244 920 268.5 968.0Q293 1016 332.0 1044.0Q371 1072 424 1072Q457 1072 490.5 1059.5Q524 1047 548 1023Q587 993 601.0 948.5Q615 904 622 830H645Q645 925 646.0 983.5Q647 1042 649 1082H626Q622 1039 612.5 1028.0Q603 1017 581 1031Q544 1057 502.5 1076.5Q461 1096 396 1096Q290 1096 210.5 1053.0Q131 1010 87.0 929.0Q43 848 43 734Q43 622 88.5 538.0Q134 454 213.5 407.0Q293 360 397 360ZM987 551Q1060 551 1115.0 578.0Q1170 605 1201.0 665.0Q1232 725 1232 824Q1232 923 1201.0 982.5Q1170 1042 1115.0 1069.0Q1060 1096 987 1096Q916 1096 860.5 1069.0Q805 1042 773.5 982.5Q742 923 742 824Q742 725 773.5 665.0Q805 605 860.5 578.0Q916 551 987 551ZM987 571Q947 571 920.0 630.5Q893 690 893 824Q893 958 920.0 1017.0Q947 1076 987 1076Q1028 1076 1054.5 1017.0Q1081 958 1081 824Q1081 690 1054.5 630.5Q1028 571 987 571ZM1657 551Q1699 551 1725.0 561.5Q1751 572 1767 590Q1783 609 1790.0 639.5Q1797 670 1797 720V989Q1797 1031 1810.0 1046.0Q1823 1061 1855 1061V1082Q1837 1081 1800.5 1079.5Q1764 1078 1729 1078Q1693 1078 1658.0 1079.5Q1623 1081 1605 1082V1061Q1632 1061 1642.5 1046.0Q1653 1031 1653 989V678Q1653 653 1649.0 634.5Q1645 616 1633.5 605.5Q1622 595 1599 595Q1573 595 1551.0 610.0Q1529 625 1515.5 651.5Q1502 678 1502 711V989Q1502 1031 1513.0 1046.0Q1524 1061 1550 1061V1082Q1534 1081 1500.5 1079.5Q1467 1078 1432 1078Q1394 1078 1354.0 1079.5Q1314 1081 1294 1082V1061Q1329 1061 1343.5 1046.0Q1358 1031 1358 989V674Q1358 629 1344.5 607.5Q1331 586 1294 586V565Q1326 568 1356 568Q1398 568 1434.5 564.5Q1471 561 1502 554V644Q1526 594 1567.0 572.5Q1608 551 1657 551ZM1958 551Q2000 551 2026.0 561.5Q2052 572 2068 590Q2084 609 2091.0 639.5Q2098 670 2098 720V989Q2098 1031 2112.5 1046.0Q2127 1061 2162 1061V1082Q2143 1081 2105.0 1079.5Q2067 1078 2030 1078Q1994 1078 1959.0 1079.5Q1924 1081 1906 1082V1061Q1933 1061 1943.5 1046.0Q1954 1031 1954 989V678Q1954 653 1949.5 634.5Q1945 616 1932.5 605.5Q1920 595 1894 595Q1868 595 1846.0 611.0Q1824 627 1810.5 654.0Q1797 681 1796 714L1791 653Q1818 593 1862.5 572.0Q1907 551 1958 551ZM2542 551Q2620 551 2671.5 614.5Q2723 678 2723 810Q2723 914 2691.5 977.0Q2660 1040 2608.0 1068.0Q2556 1096 2494 1096Q2453 1096 2418.0 1082.0Q2383 1068 2358 1036L2372 1031Q2390 1053 2414.5 1064.0Q2439 1075 2463 1075Q2518 1075 2545.0 1013.0Q2572 951 2572 824Q2572 738 2561.5 687.5Q2551 637 2531.0 615.5Q2511 594 2483 594Q2448 594 2419.0 622.5Q2390 651 2386 702L2381 667Q2399 610 2442.0 580.5Q2485 551 2542 551ZM2389 300V1062Q2364 1058 2338.0 1062.0Q2312 1066 2290.0 1075.5Q2268 1085 2253 1098L2238 1089Q2242 1075 2243.5 1061.0Q2245 1047 2245 1033V420Q2245 375 2231.5 353.5Q2218 332 2181 332V311Q2213 314 2243 314Q2284 314 2321.0 310.5Q2358 307 2389 300ZM2915 307Q2957 307 2981.5 327.5Q3006 348 3006 384Q3006 420 2981.5 440.5Q2957 461 2915 461Q2873 461 2848.5 440.5Q2824 420 2824 384Q2824 348 2848.5 327.5Q2873 307 2915 307ZM2993 554V989Q2993 1031 3007.5 1046.0Q3022 1061 3057 1061V1082Q3039 1081 3001.0 1079.5Q2963 1078 2924 1078Q2885 1078 2845.0 1079.5Q2805 1081 2785 1082V1061Q2820 1061 2834.5 1046.0Q2849 1031 2849 989V674Q2849 629 2835.5 607.5Q2822 586 2785 586V565Q2817 568 2847 568Q2889 568 2925.5 564.5Q2962 561 2993 554ZM3472 551Q3514 551 3540.5 561.5Q3567 572 3582 590Q3598 609 3605.5 639.0Q3613 669 3613 720V989Q3613 1031 3627.5 1046.0Q3642 1061 3677 1061V1082Q3658 1081 3620.0 1079.5Q3582 1078 3545 1078Q3507 1078 3470.5 1079.5Q3434 1081 3415 1082V1061Q3445 1061 3457.0 1046.0Q3469 1031 3469 989V678Q3469 653 3464.0 634.5Q3459 616 3446.0 605.5Q3433 595 3407 595Q3380 595 3357.5 610.0Q3335 625 3321.5 651.5Q3308 678 3308 711V989Q3308 1031 3320.5 1046.0Q3333 1061 3362 1061V1082Q3344 1081 3309.5 1079.5Q3275 1078 3238 1078Q3200 1078 3160.0 1079.5Q3120 1081 3100 1082V1061Q3135 1061 3149.5 1046.0Q3164 1031 3164 989V674Q3164 629 3150.5 607.5Q3137 586 3100 586V565Q3132 568 3162 568Q3204 568 3240.5 564.5Q3277 561 3308 554V644Q3333 593 3376.0 572.0Q3419 551 3472 551ZM3972 551Q4060 551 4110.0 603.0Q4160 655 4160 773H3831L3829 754H4034Q4035 705 4028.0 663.5Q4021 622 4006.0 597.0Q3991 572 3966 572Q3931 572 3906.5 616.0Q3882 660 3877 762L3880 768Q3879 780 3878.5 793.0Q3878 806 3878 820Q3878 889 3897.5 932.0Q3917 975 3947.0 994.5Q3977 1014 4008 1014Q4029 1014 4051.5 1007.5Q4074 1001 4097.0 983.5Q4120 966 4140 934L4158 940Q4146 978 4120.0 1014.0Q4094 1050 4054.0 1073.0Q4014 1096 3958 1096Q3890 1096 3838.0 1067.0Q3786 1038 3756.5 979.0Q3727 920 3727 829Q3727 736 3758.5 674.0Q3790 612 3845.5 581.5Q3901 551 3972 551ZM4329 942Q4368 942 4391.0 962.5Q4414 983 4414 1019Q4414 1055 4391.0 1075.5Q4368 1096 4329 1096Q4290 1096 4267.0 1075.5Q4244 1055 4244 1019Q4244 983 4267.0 962.5Q4290 942 4329 942Z"/></svg></a>
+  <nav aria-label="Combine."><a href="https://combineapp.org/">Website</a><a href="https://combineapp.org/support/">Support</a></nav>
+</header>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="date">Last updated: 15 December 2026</p>
+  <p>Combine. is made by Ali Tahir (“I”, “me”). This policy explains what the app does with your information. The short version: <strong>your health data stays on your phone.</strong></p>
+  <h2>What Combine reads</h2>
+  <p>With your permission, Combine reads the following from Apple Health (iPhone) or Health Connect (Android):</p>
+  <ul>
+    <li>Active and resting calories burned, and total calories burned</li>
+    <li>Steps</li>
+    <li>Food logged: calories, protein, carbohydrates and fat</li>
+    <li>Weight, body fat percentage and lean body mass (and, on iPhone, BMI)</li>
+    <li>Distance, floors climbed and exercise minutes</li>
+    <li>Heart rate (resting, average, maximum), heart-rate variability, VO₂ max, blood oxygen and breathing rate</li>
+    <li>Sleep duration, sleep stages and sleep times (also used to work out your usual bedtime for the nightly report)</li>
+    <li>Water, fibre, sugar and sodium logged</li>
+    <li>Every other nutrient your food apps save to Apple Health or Health Connect: saturated, monounsaturated and polyunsaturated fat, cholesterol, caffeine, vitamins A, B1, B2, B3, B5, B6, B7 (biotin), B9 (folate), B12, C, D, E and K, and the minerals calcium, iron, magnesium, phosphorus, potassium, zinc, chloride, copper, manganese, selenium, iodine, chromium and molybdenum</li>
+    <li>Workouts: the kind of each workout (running, swimming, strength training…), when it started and ended, its duration, and the energy burned and distance when they were recorded</li>
+  </ul>
+  <p><strong>How far back:</strong> each time you open it, Combine reads your recent days (about the last four months). Once each December, it also reads up to a year back, so the yearly report can show your whole year. On Android, reading data older than 30 days needs Health Connect’s past-data permission, which Combine asks for.</p>
+  <p>If you choose to, Combine also reads:</p>
+  <ul>
+    <li><strong>Hevy workouts</strong> via Hevy’s API, using an API key you provide</li>
+    <li><strong>Files you choose to import</strong>: a workout export (for example from Hevy or Strong), a body-measurement export from a smart-scale app, or a Garmin data export. Combine reads the file on your phone; it is not uploaded anywhere.</li>
+  </ul>
+  <p>On Android, if you allow background access, Combine also reads this data while the app is closed, only to keep your nightly report up to date.</p>
+  <h2>Food you add in Combine</h2>
+  <p>From version 1.17.0 you can add food in Combine itself (Add food on Today):</p>
+  <ul>
+    <li><strong>What is kept:</strong> each food you add (its name, the amount, its calories and nutrients, the meal and the time you ate it), the foods you type in from a label (My foods), the meals you save to add again (My meals), and the last products you scanned, so they show under Recent. They are stored <strong>only on your phone</strong>, like the rest of Combine’s data.</li>
+    <li><strong>What Combine saves to Apple Health or Health Connect:</strong> if you have connected Apple Health or Health Connect, the food you add is also saved there, with its calories, protein, carbohydrates, sugar, fat, saturated fat, fibre and salt (as sodium) and the time you ate it, so it counts once and your other apps can see it. Combine asks for permission to save food the first time you add something; it saves nothing else, and you can turn this off at any time in the Health app or Health Connect. Food Combine saved stays in Apple Health or Health Connect if you delete Combine’s data; you can delete it there. When you delete or change a food in Combine, Combine deletes or replaces its copy there.</li>
+    <li><strong>Barcodes and the camera:</strong> Scan barcode uses your camera to read the barcode on a packet. The camera picture is read on your phone and is not saved or sent anywhere; Combine never records sound. On iPhone the barcode is read by Apple’s own software and nothing is sent. On Android it is read by ML Kit, a part made by Google that works on your phone: the picture stays on the phone, but ML Kit sends Google technical information about itself for diagnostics and usage statistics, such as your phone’s model and Android version, Combine’s name and version, an identifier for the app’s installation, how long reading took and any error codes. It holds no health data, no pictures and nothing you typed, and I do not receive it. See Google’s privacy policy at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+    <li><strong>Looking foods up (Open Food Facts):</strong> to find a product, Combine sends the barcode number, or the words you search for, to Open Food Facts (openfoodfacts.org), a free, open food database, with the app’s name and version. Nothing else is sent: no health data, no account and nothing about you; as with any internet request, their servers can see your IP address, and Open Food Facts says it keeps its server logs for up to three years. See Open Food Facts’ own privacy policy at <a href="https://world.openfoodfacts.org/privacy">world.openfoodfacts.org/privacy</a>. Product data is © Open Food Facts contributors, under the Open Database Licence.</li>
+  </ul>
+  <p><strong>Health Connect (Android):</strong> Combine’s use of information received from Health Connect follows Google’s Health Connect Permissions policy, including its limited-use requirements. The data is used only to show you your own figures, reports and insights inside Combine. It is not used for advertising, it is not sold and it is not shared; it stays on your phone unless you choose to send a report.</p>
+  <h2>Athlete mode</h2>
+  <p>Athlete mode (part of Combine Premium) shows each training session of your day, using the workouts described above. Your usual sessions are worked out on your phone from your past workouts, and a session you plan yourself (Add a session) is kept on your phone. None of it is sent anywhere. Its carb tips are general guidance about training, not medical or dietary advice.</p>
+  <h2>What you enter yourself</h2>
+  <p>Combine also keeps the things you type in, on your phone: your name (optional, used for the greeting and your report), sex, age, height and weight (used to estimate your resting calories and work out your maintenance calories; Combine does not suggest a maintenance figure until you have entered them), a maintenance figure of your own if you choose to type one, your goal, eating target and step goal, your colour, layout, unit and text-size choices, and the name and phone number of a coach if you add one for reports. This stays on your device with everything else Combine saves.</p>
+  <p><strong>Break mode.</strong> If you switch Break mode on, or mark a day as a break day, Combine keeps the dates of those days with your other settings, on your phone. It never asks why you are taking a break, and the dates are not sent anywhere. “Delete all Combine data” removes them with the rest.</p>
+  <p><strong>Workouts you log.</strong> If you log a workout in Combine (Training, then Log a workout), the exercises, sets, weights, reps and times you enter are kept on your phone, along with any routines you save and any exercises you add to the list yourself. Combine uses them for your sets, muscle recovery, suggested weights and reports. If a watch or strap saved your heart rate to Apple Health or Health Connect during the workout, Combine reads the average and the highest reading for that time and keeps those two figures with the workout. They are not sent anywhere, and “Delete all Combine data” removes them with the rest.</p>
+  <h2>Where your data goes</h2>
+  <ul>
+    <li>All of the data above is processed and stored <strong>only on your device</strong>. I do not run a server, and Combine does not upload your health data anywhere.</li>
+    <li>If you back up your phone (iCloud on iPhone, Google on Android), that backup may include Combine’s saved data; it stays in your own account and Combine does not send it anywhere.</li>
+    <li>Your Hevy API key is stored in your phone’s secure storage (iOS Keychain / Android Keystore) and is only ever sent to Hevy (api.hevyapp.com) to download your workouts.</li>
+    <li>Combine has <strong>no advertising and no tracking, and I run no analytics</strong>. Health data is never sold, shared, or used for advertising or marketing. (On Android, Google’s barcode reader sends Google its own diagnostics, as described under “Food you add in Combine”.)</li>
+    <li><strong>Purchases:</strong> if you buy Combine Premium, the payment is handled by Apple or Google. Combine uses a service called RevenueCat to check whether your subscription is active. RevenueCat receives an anonymous app ID and your purchase history for Combine (what was bought and when). It does not receive your name, your payment details or any health data; as with any internet request, it can see your IP address. See <a href="https://revenuecat.com/privacy">revenuecat.com/privacy</a>. If you would like that purchase record deleted, email me and I will have it deleted.</li>
+    <li><strong>App updates (iPhone):</strong> when you open the app, Combine asks Apple’s App Store (itunes.apple.com) whether a newer version is available, and tells you if there is. The request names only Combine’s App Store listing and the region your phone is set to. It contains no health data and nothing about you; as with any internet request, Apple’s servers can see your IP address. On Android, updates come through Google Play and Combine makes no request of its own.</li>
+    <li>Notifications are created on your phone. Their content is not sent to me.</li>
+    <li><strong>Widget and Dynamic Island (iPhone):</strong> the Home Screen and Lock Screen widget, and the optional Dynamic Island card, show today’s eaten, burned and net calories. They are built on your phone and shown by iOS; the figures are not sent to me.</li>
+    <li><strong>Send feedback:</strong> the button in the About Combine card at the bottom of Settings opens a new email, in your own email app, addressed to <a href="mailto:combineapp.support@gmail.com">combineapp.support@gmail.com</a>. Its last line names the version and build number of Combine and your phone’s software (for example “Sent from Combine 1.15.0 (47) on iOS 19.2”), the same numbers that About Combine shows; you can change or delete anything before sending. Nothing is sent unless you press Send in your email app. If you do, I see your email address and what you wrote, and I use it only to reply and to improve Combine. I keep it only as long as I need it, and I will delete it if you ask.</li>
+    <li><strong>In-app events:</strong> while a seasonal event such as Christmas is on, Combine notes on your phone that you opened the app during it, so your yearly report can list the event looks you unlocked that year. The note is kept on your phone only, like the rest of your settings; it is not sent to me or anyone else, and Delete all Combine data removes it.</li>
+    <li><strong>Ratings:</strong> after you have used the app on several days, Combine may ask you to rate it, using Apple’s or Google’s own rating prompt (never more than three times a year). To decide when to ask, it keeps a count of the days you have opened the app and the dates it asked, on your phone only. Apple or Google handles the rating itself; I do not see who rated.</li>
+    <li><strong>Reports you share:</strong> if you use Share report (PDF) or “Send to coach”, Combine creates a PDF of your report on your phone and opens Messages or your phone’s share sheet with it attached. It is only sent if you press Send in the app you choose, and only to the person you choose. The report holds the figures it shows, and your name if you entered one.</li>
+  </ul>
+  <h2>About the figures</h2>
+  <p>Combine shows what your phone, watch and other apps record. If a device isn’t worn or isn’t connected, or an activity isn’t recorded, figures such as calories burned, steps and workouts can come out too low, and your balance and recovery can look off. Maintenance calories, eating targets, muscle recovery and suggested weights are estimates worked out from your own numbers. Product information from Open Food Facts is added by volunteers and can contain mistakes: it is for information only and must not be used for medical purposes, so check the packet. Combine is not a medical device and does not give medical advice.</p>
+  <h2>Your choices</h2>
+  <ul>
+    <li>You can change which data Combine can read, and whether it can save the food you add, at any time in the Health app (iPhone: Settings → Health → Data Access &amp; Devices → Combine) or in Health Connect (Android: Health Connect → App permissions → Combine).</li>
+    <li>You can turn the camera off for Combine in your phone’s settings; you can still type food in from its label.</li>
+    <li>Settings → “Delete all Combine data” removes what Combine has stored on your phone: the details you entered, the health figures and workouts it saved, the food you added, your My foods, your saved meals and the products you scanned, your Hevy key, and the figures shown in the widget and Dynamic Island. It keeps one small note, whether your Premium is active, so the app knows your plan when it opens or when you are offline. To remove everything, including your Hevy key, use Delete all Combine data before you uninstall the app. Subscriptions are managed and cancelled in your App Store or Google Play account settings.</li>
+  </ul>
+  <h2>Your rights</h2>
+  <p>Almost everything Combine holds is on your own phone, under your control. A small amount of personal information reaches me or a company working for me, and for that I am the data controller (Ali Tahir, <a href="mailto:combineapp.support@gmail.com">combineapp.support@gmail.com</a>):</p>
+  <ul>
+    <li><strong>Emails you send me.</strong> I use them to answer you and to fix or improve Combine (my legitimate interest in supporting the app). I keep them only as long as I need them and delete them if you ask.</li>
+    <li><strong>Your purchase record at RevenueCat</strong> (an anonymous app ID and what was bought and when). It is used to give you the Premium you paid for (our contract with you). RevenueCat, Inc. is a company in the United States, so this record is held there.</li>
+  </ul>
+  <p>Under UK and EU data protection law you can ask me for a copy of the personal information I hold about you, ask me to correct or delete it, or object to how I use it: email me and I will answer within one month. If you are unhappy with how I have handled your information, you can complain to the UK Information Commissioner’s Office (ico.org.uk) or, in the EU, to your local data protection authority.</p>
+  <h2>This page</h2>
+  <p>This page has no cookies, no analytics and no tracking, and it loads nothing from other websites. It is hosted by GitHub Pages, which, like any web host, processes visitors’ IP addresses to deliver the page and keep the service secure.</p>
+  <h2>Children</h2>
+  <p>Combine is not directed at children under 13.</p>
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted here with a new date.</p>
+  <h2>Contact</h2>
+  <p><a href="mailto:combineapp.support@gmail.com">combineapp.support@gmail.com</a></p>
+</main>
+<footer><a href="https://combineapp.org/">combineapp.org</a> · <a href="https://combineapp.org/support/">Support</a></footer>
 </body>
 </html>
